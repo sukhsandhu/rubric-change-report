@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "criteria": [
+    {
+      "id": "handover",
+      "title": "Peer handover",
+      "points": 6,
+      "required": true
+    },
+    {
+      "id": "evidence",
+      "title": "Evidence selection",
+      "points": 6,
+      "description": "Cite the source of each item."
+    }
+  ]
+}

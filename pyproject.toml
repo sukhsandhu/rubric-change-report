@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rubric-change-report"
+version = "0.1.0"
+description = "Compare point-based assessment rubrics across revisions."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = []
+
+[project.scripts]
+rubric-change-report = "rubric_change_report:main"
+
+[project.urls]
+Repository = "https://github.com/sukhsandhu/rubric-change-report"
+
+[tool.setuptools]
+py-modules = ["rubric_change_report"]
